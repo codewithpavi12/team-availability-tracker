@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team Availability Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="header">
+    <div>
+      <h1>Team Availability Tracker</h1>
+      <p>Monitor your team's availability in real time</p>
+    </div>
+
+    <div class="refresh-info">
+      <span class="live-dot"></span>
+      Live
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="summary">
+      <div class="summary-card">
+        <span class="summary-number" id="totalMembers">0</span>
+        <span>Total Members</span>
+      </div>
+
+      <div class="summary-card available-card">
+        <span class="summary-number" id="availableCount">0</span>
+        <span>Available</span>
+      </div>
+
+      <div class="summary-card busy-card">
+        <span class="summary-number" id="busyCount">0</span>
+        <span>Busy</span>
+      </div>
+
+      <div class="summary-card away-card">
+        <span class="summary-number" id="awayCount">0</span>
+        <span>Away</span>
+      </div>
+    </section>
+
+    <section class="team-section">
+
+      <div class="section-heading">
+  <h2>Team Members</h2>
+
+  <div class="controls">
+    <select id="statusFilter">
+      <option value="All">All</option>
+      <option value="Available">Available</option>
+      <option value="Busy">Busy</option>
+      <option value="Away">Away</option>
+    </select>
+
+    <button id="refreshButton">
+      Refresh
+    </button>
+  </div>
+</div>
+
+      <div id="teamContainer" class="team-grid">
+        <p class="loading">Loading team members...</p>
+      </div>
+
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,241 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f7fb;
+  color: #1f2937;
+}
+
+/* Header */
+.header {
+  background: #1f2937;
+  color: white;
+  padding: 25px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header h1 {
+  font-size: 28px;
+  margin-bottom: 6px;
+}
+
+.header p {
+  color: #d1d5db;
+}
+
+.refresh-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: bold;
+}
+
+.live-dot {
+  width: 10px;
+  height: 10px;
+  background: #22c55e;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+/* Main container */
+.container {
+  width: 84%;
+  max-width: 1200px;
+  margin: 30px auto;
+}
+
+/* Summary cards */
+.summary {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-bottom: 30px;
+}
+
+.summary-card {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.summary-number {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.available-card {
+  border-left: 5px solid #22c55e;
+}
+
+.busy-card {
+  border-left: 5px solid #f59e0b;
+}
+
+.away-card {
+  border-left: 5px solid #ef4444;
+}
+
+/* Team section */
+.team-section {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+.controls {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+#statusFilter {
+  padding: 9px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 7px;
+  background: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+.section-heading h2 {
+  font-size: 22px;
+}
+
+#refreshButton {
+  border: none;
+  background: #2563eb;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+#refreshButton:hover {
+  background: #1d4ed8;
+}
+
+/* Team cards */
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.team-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 20px;
+  background: #fafafa;
+}
+
+.team-card h3 {
+  margin-bottom: 6px;
+  font-size: 19px;
+}
+
+.team-role {
+  color: #6b7280;
+  margin-bottom: 15px;
+}
+
+/* Status badge */
+.status-badge {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.status-Available {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.status-Busy {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.status-Away {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+/* Status buttons */
+.status-buttons {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+
+.status-buttons button {
+  border: 1px solid #d1d5db;
+  background: white;
+  padding: 7px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.status-buttons button:hover {
+  background: #f3f4f6;
+}
+
+.loading {
+  text-align: center;
+  color: #6b7280;
+  padding: 30px;
+}
+
+/* Mobile responsive */
+@media (max-width: 800px) {
+
+  .summary {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .team-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+}
+
+@media (max-width: 550px) {
+
+  .container {
+    width: 92%;
+  }
+
+  .summary {
+    grid-template-columns: 1fr;
+  }
+
+  .team-grid {
+    grid-template-columns: 1fr;
+  }
+}
